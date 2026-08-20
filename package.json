@@ -1,1 +1,36 @@
-{"scripts":{"dev":"vite","build":"tsc -b && vite build","lint":"eslint .","preview":"vite preview"},"dependencies":{"@netlify/functions":"latest","@supabase/supabase-js":"latest","@vitejs/plugin-react":"latest","vite":"latest","typescript":"latest","react":"latest","react-dom":"latest","react-router-dom":"latest","framer-motion":"latest","lucide-react":"latest","@react-three/fiber":"latest","three":"latest","zod":"latest","razorpay":"latest"},"devDependencies":{"eslint":"latest","@eslint/js":"latest","typescript-eslint":"latest","tailwindcss":"latest","postcss":"latest","autoprefixer":"latest","@types/react":"latest","@types/react-dom":"latest","@types/node":"latest"}}
+{
+  "name": "masti-mart",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "tsc --noEmit",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@netlify/functions": "^2.8.2",
+    "@supabase/supabase-js": "^2.45.4",
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.8",
+    "typescript": "^5.6.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2",
+    "framer-motion": "^11.5.4",
+    "lucide-react": "^0.468.0",
+    "@react-three/fiber": "^8.17.8",
+    "three": "^0.168.0",
+    "zod": "^3.23.8",
+    "razorpay": "^2.9.4"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.13",
+    "postcss": "^8.4.47",
+    "autoprefixer": "^10.4.20",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.0",
+    "@types/node": "^22.7.4"
+  }
+}
